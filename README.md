@@ -1,68 +1,37 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-  <div id="badges">
-    
-<a href="https://www.linkedin.com/in/ay-ibrahim/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+## Ahmed Ibrahim
 
-</a>
+MSc Computing (Artificial Intelligence and Machine Learning) student at Imperial College London.
+B.Sc. Computer Science (AI and Data Science), Prince Sultan University, 4.0/4.0, First Class Honours.
 
-<a href="https://www.instagram.com/ahmed_yasser_647/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Profile Badge"/>
-</a>
+I apply machine learning to neural signals. My work covers EEG decoding, non-invasive brain-computer interfaces for assistive communication, and self-supervised learning for neurological monitoring.
 
-<a href="https://api.whatsapp.com/send?phone=966544286947">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Badge"/>
-</a>
+### Research interests
 
-</div>
-<!--
-<img src="https://komarev.com/ghpvc/?username=AhmedYasserIbrahim&style=flat-square&color=blue" alt=""/>
--->
-<h1>
-  hey there
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-</h1>
-</div>
+- EEG decoding and non-invasive brain-computer interfaces
+- Assistive communication for people with severe motor or speech impairments
+- Self-supervised and label-efficient learning for physiological signals
+- Neurological monitoring, including seizure detection
 
+### Publications
 
-<div align="center">
-  <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="450" height="300"/>
-</div>
+- **A. Ibrahim** et al. *Nibras*: a non-invasive EEG brain-computer interface for assistive communication. IEEE ICAD 2026, oral presentation, first author. [IEEE Xplore](https://ieeexplore.ieee.org/document/11691955)
+- W. Boulila, **A. Ibrahim** et al. *A Systematic Study of End-to-End Self-Supervised Fine-Tuning for Label-Efficient IoT Intrusion Detection*. Submitted to Internet of Things (Elsevier).
+- *Istidlal*: an Arabic LLM benchmark for economic reasoning. Data (MDPI), 2026, accepted, second author.
 
----
+Full list on [Google Scholar](https://scholar.google.com/citations?user=4J6ryq4AAAAJ).
 
-### :woman_technologist: About Me :
-I am a computer science junior.
-- 📚 I'm studying Computer Science at Prince Sultan University with a GPA of 4.0
-- ✍️ Interested in research in the field of AI and Data Science.
-- 🤖 Knowledgeable about the development of automated systems and AI chatbots.
-- 🥇 Experienced in hackathons with multiple successful participations.
-- 👨‍🏫 Online course instructor at [Qimah](https://qimah.net/instructor/ahmed_yasser/)
-- 🔍 Looking for internships or volunteering opportunities in the field.
-- ✉️ Contact me through <a href="https://www.linkedin.com/in/ay-ibrahim/"> <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+### Research experience
 
----
+- **Nibras, Prince Sultan University** (supervisor: Dr ElMoatez Billah Nagoudi). Led the project end to end. Collected motor-imagery EEG from 11 volunteers on a 14-channel consumer headset and benchmarked five model families. A filter-bank Riemannian tangent-space model with an SVM reached 92.8% accuracy on a stratified split. First place at ICSDI VentureZ.
+- **RIOTU Lab, Prince Sultan University**, student researcher, Sep 2025 to Feb 2026. Self-supervised (JEPA-based) learning for EEG seizure detection, co-supervised with a faculty member at Harvard Medical School. Built the experiment framework for label-efficient IoT intrusion detection on CICIoT2023.
+- **PwC Middle East**, Cybersecurity and Digital Trust. Evaluated AI startups in the SDAIA AI Sandbox Program for compliance with Saudi Arabia's Personal Data Protection Law.
 
-### :hammer_and_wrench: Languages and Tools :
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/> 
-  
-</div>
+### Service
 
----
+- Hackathon Co-Chair, IEEE ICAD 2027 Steering Committee
 
-### :fire: My Stats :
-<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
-  <div>
-    <a href="https://git.io/streak-stats">
-      <img src="http://github-readme-streak-stats.herokuapp.com?user=AhmedYasserIbrahim&theme=dark&background=000000" alt="GitHub Streak" />
-    </a>
-  </div>
-  <div>
-    <a href="https://github.com/anuraghazra/github-readme-stats">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedYasserIbrahim&layout=compact&theme=vision-friendly-dark" alt="Top Langs" />
-    </a>
-  </div>
-</div>
+### Contact
+
+- Email: ahmed.ibrahim26@imperial.ac.uk
+- [LinkedIn](https://www.linkedin.com/in/ay-ibrahim/)
+- [Google Scholar](https://scholar.google.com/citations?user=4J6ryq4AAAAJ)
